@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Padding -->
+    <dimen name="padding_default">16dp</dimen>
+    <dimen name="padding_small">12dp</dimen>
+    <dimen name="padding_xs">8dp</dimen>
+    <dimen name="padding_md">12dp</dimen>
+    <dimen name="padding_lg">20dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+    <dimen name="spacing_xxxl">40dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_xs">10sp</dimen>
+    <dimen name="text_size_sm">11sp</dimen>
+    <dimen name="text_size_md">13sp</dimen>
+    <dimen name="text_size_lg">14sp</dimen>
+    <dimen name="text_size_xl">16sp</dimen>
+    <dimen name="text_size_title">24sp</dimen>
+    <dimen name="text_size_heading">28sp</dimen>
+    <dimen name="text_size_large">40sp</dimen>
+    <dimen name="text_size_splash">32sp</dimen>
+
+    <!-- Button Sizes -->
+    <dimen name="button_height_sm">32dp</dimen>
+    <dimen name="button_height_md">40dp</dimen>
+    <dimen name="button_height_lg">48dp</dimen>
+    <dimen name="button_height_input">48dp</dimen>
+
+    <!-- Input Sizes -->
+    <dimen name="input_height">48dp</dimen>
+
+    <!-- Icon Sizes -->
+    <dimen name="icon_size_sm">16dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_lg">32dp</dimen>
+    <dimen name="icon_size_xl">40dp</dimen>
+
+    <!-- Bottom Nav -->
+    <dimen name="bottom_nav_height">70dp</dimen>
+
+    <!-- Corner Radius -->
+    <dimen name="corner_radius_sm">6dp</dimen>
+    <dimen name="corner_radius_md">10dp</dimen>
+    <dimen name="corner_radius_lg">12dp</dimen>
+
+    <!-- Shadow -->
+    <dimen name="shadow_xs">2dp</dimen>
+    <dimen name="shadow_lg">8dp</dimen>
+
+    <!-- Splash Specific -->
+    <dimen name="splash_logo_size">80dp</dimen>
+
+    <!-- Login Specific -->
+    <dimen name="login_logo_size">100dp</dimen>
+
+    <!-- Reward Specific -->
+    <dimen name="reward_emoji_size">60sp</dimen>
+</resources>

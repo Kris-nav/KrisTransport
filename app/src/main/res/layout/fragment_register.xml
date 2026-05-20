@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/padding_large"
+        android:paddingVertical="@dimen/padding_large">
+
+        <!-- Logo Container -->
+        <FrameLayout
+            android:layout_width="@dimen/login_logo_size"
+            android:layout_height="@dimen/login_logo_size"
+            android:background="@drawable/rounded_background_dark"
+            android:layout_marginBottom="@dimen/spacing_xl">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🚍"
+                android:textSize="80sp"
+                android:layout_gravity="center" />
+        </FrameLayout>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/register_title"
+            android:textSize="@dimen/text_size_heading"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Join KRIS Transport today"
+            android:textSize="@dimen/text_size_lg"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="@dimen/spacing_md" />
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/spacing_xxl" />
+
+        <!-- Username Input -->
+        <EditText
+            android:id="@+id/et_username"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_input"
+            android:hint="@string/register_username_hint"
+            android:textColor="@color/white"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="@dimen/text_size_lg"
+            android:background="@drawable/rounded_input_background"
+            android:paddingHorizontal="@dimen/padding_default"
+            android:inputType="text"
+            android:layout_marginBottom="@dimen/spacing_md" />
+
+        <!-- Email Input -->
+        <EditText
+            android:id="@+id/et_email"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_input"
+            android:hint="@string/register_email_hint"
+            android:textColor="@color/white"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="@dimen/text_size_lg"
+            android:background="@drawable/rounded_input_background"
+            android:paddingHorizontal="@dimen/padding_default"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="@dimen/spacing_md" />
+
+        <!-- Password Input -->
+        <EditText
+            android:id="@+id/et_password"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_input"
+            android:hint="@string/register_password_hint"
+            android:textColor="@color/white"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="@dimen/text_size_lg"
+            android:background="@drawable/rounded_input_background"
+            android:paddingHorizontal="@dimen/padding_default"
+            android:inputType="textPassword"
+            android:layout_marginBottom="@dimen/spacing_md" />
+
+        <!-- Confirm Password Input -->
+        <EditText
+            android:id="@+id/et_confirm_password"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_input"
+            android:hint="@string/register_confirm_password_hint"
+            android:textColor="@color/white"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="@dimen/text_size_lg"
+            android:background="@drawable/rounded_input_background"
+            android:paddingHorizontal="@dimen/padding_default"
+            android:inputType="textPassword"
+            android:layout_marginBottom="@dimen/spacing_lg" />
+
+        <!-- Error Message -->
+        <TextView
+            android:id="@+id/tv_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_error"
+            android:textSize="@dimen/text_size_sm"
+            android:visibility="gone"
+            android:layout_marginBottom="@dimen/spacing_lg" />
+
+        <!-- Register Button -->
+        <Button
+            android:id="@+id/btn_register"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_lg"
+            android:text="@string/register_button"
+            android:textSize="@dimen/text_size_lg"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:background="@drawable/green_button_background"
+            android:layout_marginBottom="@dimen/spacing_lg" />
+
+        <!-- Login Link -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/spacing_md">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/register_have_account"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_size_md" />
+
+            <TextView
+                android:id="@+id/tv_login_link"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/register_login_link"
+                android:textColor="@color/accent_green"
+                android:textSize="@dimen/text_size_md"
+                android:textStyle="bold"
+                android:layout_marginStart="@dimen/spacing_sm" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

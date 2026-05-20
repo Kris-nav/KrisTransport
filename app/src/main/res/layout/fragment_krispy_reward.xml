@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary"
+    android:gravity="center">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="@dimen/padding_large">
+
+            <!-- Main Card -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/spacing_md"
+                android:background="@drawable/card_background"
+                android:elevation="@dimen/shadow_lg">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/padding_large"
+                    android:gravity="center">
+
+                    <!-- Emoji -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🍟"
+                        android:textSize="@dimen/reward_emoji_size" />
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/spacing_md" />
+
+                    <!-- Title -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/reward_title"
+                        android:textSize="@dimen/text_size_title"
+                        android:textColor="@color/badge_gold"
+                        android:textStyle="bold"
+                        android:gravity="center" />
+
+                    <!-- Subtitle -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/reward_subtitle"
+                        android:textSize="@dimen/text_size_lg"
+                        android:textColor="@color/eco_green_light"
+                        android:textStyle="bold"
+                        android:layout_marginTop="@dimen/spacing_sm" />
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/spacing_lg" />
+
+                    <!-- Voucher Code Card -->
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/eco_card_background"
+                        android:padding="@dimen/padding_default">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:gravity="center">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/reward_voucher_code"
+                                android:textSize="@dimen/text_size_sm"
+                                android:textColor="@color/text_secondary" />
+
+                            <Space
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/spacing_sm" />
+
+                            <TextView
+                                android:id="@+id/tv_voucher_code"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="KRISPY2024ECO"
+                                android:textSize="22sp"
+                                android:textColor="@color/eco_green_light"
+                                android:textStyle="bold" />
+
+                            <Space
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/spacing_sm" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/reward_validity"
+                                android:textSize="@dimen/text_size_sm"
+                                android:textColor="@color/badge_light_green"
+                                android:gravity="center" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/spacing_lg" />
+
+                    <!-- How to Redeem Card -->
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/card_background"
+                        android:padding="@dimen/padding_md">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/reward_how_to_redeem"
+                                android:textSize="@dimen/text_size_md"
+                                android:textStyle="bold"
+                                android:textColor="@color/white" />
+
+                            <Space
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/spacing_sm" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/reward_step_1"
+                                android:textSize="@dimen/text_size_sm"
+                                android:textColor="@color/text_secondary"
+                                android:layout_marginTop="@dimen/spacing_xs" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/reward_step_2"
+                                android:textSize="@dimen/text_size_sm"
+                                android:textColor="@color/text_secondary"
+                                android:layout_marginTop="@dimen/spacing_xs" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/reward_step_3"
+                                android:textSize="@dimen/text_size_sm"
+                                android:textColor="@color/text_secondary"
+                                android:layout_marginTop="@dimen/spacing_xs" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/spacing_md" />
+
+                    <!-- Eco Message -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/reward_eco_message"
+                        android:textSize="@dimen/text_size_sm"
+                        android:textColor="@color/eco_green_light"
+                        android:gravity="center"
+                        android:layout_marginVertical="@dimen/spacing_md" />
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/spacing_md" />
+
+                    <!-- Claim Button -->
+                    <Button
+                        android:id="@+id/btn_claim"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_height_lg"
+                        android:text="@string/reward_claim"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textSize="@dimen/text_size_lg"
+                        android:background="@drawable/green_button_background" />
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/spacing_md" />
+
+                    <!-- Back Button -->
+                    <Button
+                        android:id="@+id/btn_back_home"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_height_md"
+                        android:text="@string/reward_back_home"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:textSize="@dimen/text_size_md"
+                        android:background="@drawable/card_background" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

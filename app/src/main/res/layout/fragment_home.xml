@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header with User Greeting -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/primary_dark"
+            android:padding="@dimen/padding_default">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_greeting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome Back!"
+                    android:textSize="@dimen/text_size_heading"
+                    android:textColor="@color/white"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_user_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kristoferson"
+                    android:textSize="@dimen/text_size_lg"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginTop="@dimen/spacing_xs" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Carbon Tracker Card -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/spacing_md"
+            android:background="@drawable/card_background">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/padding_default"
+                android:gravity="center_vertical">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_weekly_carbon"
+                        android:textSize="@dimen/text_size_md"
+                        android:textColor="@color/text_secondary" />
+
+                    <TextView
+                        android:id="@+id/tv_carbon_amount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="38 kg CO₂"
+                        android:textSize="@dimen/text_size_title"
+                        android:textColor="@color/eco_green_light"
+                        android:textStyle="bold"
+                        android:layout_marginTop="@dimen/spacing_xs" />
+                </LinearLayout>
+
+                <FrameLayout
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/eco_green_rounded">
+
+                    <TextView
+                        android:id="@+id/tv_carbon_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✓"
+                        android:textSize="22sp"
+                        android:textColor="@color/eco_green_light"
+                        android:layout_gravity="center" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Eco Banner (Conditional) -->
+        <FrameLayout
+            android:id="@+id/eco_banner_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="visible">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/spacing_md"
+                android:background="@drawable/eco_card_background">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="@dimen/padding_default"
+                    android:gravity="center_vertical">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/home_eco_friendly"
+                            android:textSize="@dimen/text_size_lg"
+                            android:textColor="@color/eco_green_light"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tv_carbon_left"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="12kg carbon left!"
+                            android:textSize="@dimen/text_size_md"
+                            android:textColor="@color/badge_light_green"
+                            android:layout_marginTop="@dimen/spacing_xs" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/home_krispy_fries"
+                            android:textSize="@dimen/text_size_sm"
+                            android:textColor="@color/badge_gold"
+                            android:textStyle="bold"
+                            android:layout_marginTop="@dimen/spacing_sm" />
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btn_claim_reward"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height_sm"
+                        android:text="@string/home_claim"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/text_size_sm"
+                        android:textStyle="bold"
+                        android:background="@drawable/green_button_background"
+                        android:paddingHorizontal="@dimen/padding_default" />
+                </LinearLayout>
+            </FrameLayout>
+        </FrameLayout>
+
+        <!-- Routes List -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Available Routes"
+            android:textSize="@dimen/text_size_lg"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_margin="@dimen/spacing_md" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_routes"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingBottom="@dimen/bottom_nav_height" />
+
+        <!-- Bottom Navigation Bar -->
+        <include
+            android:id="@+id/bottom_nav"
+            layout="@layout/component_bottom_nav" />
+
+    </LinearLayout>
+
+    <!-- Loading Indicator -->
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="@dimen/spacing_xxl"
+        android:layout_height="@dimen/spacing_xxl"
+        android:layout_gravity="center"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
+</FrameLayout>

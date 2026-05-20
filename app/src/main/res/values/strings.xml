@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KRIS Transport</string>
+    <string name="splash_title">KRIS TRANSPORT</string>
+    <string name="splash_subtitle">Eco-Friendly Jeepney Rides</string>
+    <string name="login_title">KRIS Transport</string>
+    <string name="login_subtitle">User Login</string>
+    <string name="login_email_hint">Username or Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="login_no_account">Don\'t have an account?</string>
+    <string name="login_register_link">Register here</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_error_all_fields">Please enter all fields</string>
+    <string name="login_error_password_length">Password must be at least 6 characters</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_username_hint">Username</string>
+    <string name="register_email_hint">Email</string>
+    <string name="register_password_hint">Password</string>
+    <string name="register_confirm_password_hint">Confirm Password</string>
+    <string name="register_button">Register</string>
+    <string name="register_have_account">Already have an account?</string>
+    <string name="register_login_link">Login here</string>
+    <string name="register_error_all_fields">Please fill all fields</string>
+    <string name="register_error_password_length">Password must be at least 6 characters</string>
+    <string name="register_error_password_match">Passwords do not match</string>
+    <string name="register_error_email">Please enter valid email</string>
+    <string name="home_available">av</string>
+    <string name="home_rating_separator">•</string>
+    <string name="home_e_jeep">E-Jeep</string>
+    <string name="home_standard">Standard</string>
+    <string name="home_carbon_label">Carbon</string>
+    <string name="home_type_label">Type</string>
+    <string name="home_book_now">Book Now</string>
+    <string name="home_eco_friendly">Eco-Friendly Rider</string>
+    <string name="home_carbon_left">kg carbon left</string>
+    <string name="home_krispy_fries">FREE KRISPY FRIES Coupon</string>
+    <string name="home_claim">Claim</string>
+    <string name="home_weekly_carbon">Weekly Carbon Track</string>
+    <string name="favorites_empty">No favorite routes yet</string>
+    <string name="favorites_title">Favorite Routes</string>
+    <string name="orders_empty">No orders yet</string>
+    <string name="orders_title">Your Orders</string>
+    <string name="orders_pending">Pending</string>
+    <string name="orders_confirmed">Confirmed</string>
+    <string name="orders_in_progress">In Progress</string>
+    <string name="orders_completed">Completed</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_terms">Terms and Conditions</string>
+    <string name="settings_about">About Us</string>
+    <string name="settings_logout">Logout</string>
+    <string name="profile_title">My Profile</string>
+    <string name="profile_edit_name">Edit Name</string>
+    <string name="profile_edit_email">Edit Email</string>
+    <string name="profile_edit_phone">Edit Phone</string>
+    <string name="profile_save">Save</string>
+    <string name="profile_cancel">Cancel</string>
+    <string name="profile_delete_account">Delete Account</string>
+    <string name="profile_logout">Logout</string>
+    <string name="profile_full_name">Full Name</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_phone">Phone Number</string>
+    <string name="profile_birthday">Birthday</string>
+    <string name="profile_gender">Gender</string>
+    <string name="payment_title">Payment Method</string>
+    <string name="payment_cash">Cash</string>
+    <string name="payment_card">Credit Card</string>
+    <string name="payment_kris_wallet">KRIS Wallet</string>
+    <string name="payment_gcash">GCash</string>
+    <string name="payment_proceed">Proceed to Payment</string>
+    <string name="tracking_title">Track Your Ride</string>
+    <string name="tracking_driver">Driver</string>
+    <string name="tracking_plate">Plate Number</string>
+    <string name="tracking_eta">ETA</string>
+    <string name="tracking_arriving_soon">Arriving Soon</string>
+    <string name="rating_title">Rate Your Ride</string>
+    <string name="rating_how_was">How was your ride?</string>
+    <string name="rating_submit">Submit Rating</string>
+    <string name="rating_thanks">Thanks for rating</string>
+    <string name="reward_title">KRISPY FRIES</string>
+    <string name="reward_subtitle">Eco-Rider Reward</string>
+    <string name="reward_voucher_code">Your Voucher Code</string>
+    <string name="reward_validity">Valid for 7 days</string>
+    <string name="reward_how_to_redeem">How to Redeem</string>
+    <string name="reward_step_1">1. Visit any Krispy Fries branch in Cebu</string>
+    <string name="reward_step_2">2. Show this screen or enter code at counter</string>
+    <string name="reward_step_3">3. Enjoy your FREE Large Fries</string>
+    <string name="reward_eco_message">You earned this by being an eco-friendly rider</string>
+    <string name="reward_claim">Claim Reward</string>
+    <string name="reward_claimed">Claimed</string>
+    <string name="reward_back_home">Back to Home</string>
+    <string name="delete_title">Delete Account</string>
+    <string name="delete_confirmation">Are you sure you want to delete your account?</string>
+    <string name="delete_warning">This action cannot be undone</string>
+    <string name="delete_button">Delete</string>
+    <string name="delete_password_hint">Enter your password to confirm</string>
+    <string name="delete_cancel">Cancel</string>
+    <string name="button_back">Back</string>
+    <string name="button_next">Next</string>
+    <string name="button_skip">Skip</string>
+    <string name="button_done">Done</string>
+    <string name="button_close">Close</string>
+    <string name="currency_symbol">P</string>
+    <string name="co2_unit">kg CO2</string>
+    <string name="minutes">min</string>
+
+    <!-- Language Array for Settings -->
+    <string-array name="languages">
+        <item>English</item>
+        <item>Filipino</item>
+        <item>Spanish</item>
+    </string-array>
+
+    <!-- Theme Array for Settings -->
+    <string-array name="themes">
+        <item>Dark</item>
+        <item>Light</item>
+        <item>Auto</item>
+    </string-array>
+</resources>

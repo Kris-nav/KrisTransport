@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#2D2D2D</color>
+    <color name="primary_dark">#1A1A1A</color>
+    <color name="accent">#22C55E</color>
+    <color name="accent_green">#22C55E</color>
+
+    <!-- Background Colors -->
+    <color name="background_primary">#1A1A1A</color>
+    <color name="background_card">#252525</color>
+    <color name="background_secondary">#404040</color>
+    <color name="background_tertiary">#1A1A1A</color>
+    <color name="splash_background">#A56B6B</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#888888</color>
+    <color name="text_tertiary">#666666</color>
+    <color name="text_error">#EF4444</color>
+
+    <!-- Eco/Green Colors -->
+    <color name="eco_green_light">#22C55E</color>
+    <color name="eco_green_dark">#1F4C2F</color>
+    <color name="eco_green_rounded">#1F4C2F</color>
+
+    <!-- Badge Colors -->
+    <color name="badge_gold">#FFD700</color>
+    <color name="badge_yellow">#FFD700</color>
+    <color name="badge_light_green">#86EFAC</color>
+
+    <!-- Status Colors -->
+    <color name="error_red">#EF4444</color>
+    <color name="success_green">#22C55E</color>
+    <color name="warning_yellow">#FFD700</color>
+    <color name="info_blue">#3B82F6</color>
+
+    <!-- Border Colors -->
+    <color name="border_light">#404040</color>
+    <color name="border_dark">#252525</color>
+
+    <!-- Special Colors -->
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
