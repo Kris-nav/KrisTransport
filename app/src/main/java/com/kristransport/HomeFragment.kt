@@ -1,10 +1,13 @@
 package com.kristransport
 
 import android.os.Bundle
+import android.text.Editable
+import android.text.TextWatcher
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
+import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.ProgressBar
 import android.widget.TextView
@@ -27,8 +30,15 @@ class HomeFragment : Fragment() {
     private lateinit var btnClaimReward: Button
     private lateinit var ecoBannerContainer: FrameLayout
     private lateinit var progressBar: ProgressBar
+    private lateinit var etSearch: EditText
 
-    override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View? {
+    private var allRoutes: List<RouteInfo> = emptyList()
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View? {
         return inflater.inflate(R.layout.fragment_home, container, false)
     }
 
@@ -36,6 +46,7 @@ class HomeFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
         initializeViews(view)
         setupRecyclerView()
+        setupSearch()
         observeViewModel()
         setupBottomNavigation(view)
     }
@@ -50,6 +61,7 @@ class HomeFragment : Fragment() {
         ecoBannerContainer = view.findViewById(R.id.eco_banner_container)
         rvRoutes = view.findViewById(R.id.rv_routes)
         progressBar = view.findViewById(R.id.progress_bar)
+        etSearch = view.findViewById(R.id.et_search)
 
         homeViewModel.appState.observe(viewLifecycleOwner) { appState ->
             val firstName = appState.userData.fullName.split(" ").firstOrNull() ?: "User"
@@ -72,16 +84,38 @@ class HomeFragment : Fragment() {
             },
             favoriteIds = emptySet()
         )
-
         rvRoutes.apply {
             layoutManager = LinearLayoutManager(requireContext())
             adapter = routeAdapter
         }
     }
 
+    private fun setupSearch() {
+        etSearch.addTextChangedListener(object : TextWatcher {
+            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
+            override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
+            override fun afterTextChanged(s: Editable?) {
+                filterRoutes(s.toString())
+            }
+        })
+    }
+
+    private fun filterRoutes(query: String) {
+        val filtered = if (query.isBlank()) {
+            allRoutes
+        } else {
+            allRoutes.filter { route ->
+                route.name.contains(query, ignoreCase = true) ||
+                        route.number.contains(query, ignoreCase = true)
+            }
+        }
+        routeAdapter.updateRoutes(filtered)
+    }
+
     private fun observeViewModel() {
         homeViewModel.routes.observe(viewLifecycleOwner) { routes ->
-            routeAdapter.updateRoutes(routes)
+            allRoutes = routes
+            filterRoutes(etSearch.text.toString())
         }
 
         homeViewModel.appState.observe(viewLifecycleOwner) { appState ->
@@ -91,7 +125,9 @@ class HomeFragment : Fragment() {
             val isGood = CarbonCalculator.isUnderWeeklyLimit(carbon)
             tvCarbonStatus.text = if (isGood) "✓" else "!"
             tvCarbonStatus.setTextColor(
-                requireContext().getColor(if (isGood) R.color.eco_green_light else R.color.text_error)
+                requireContext().getColor(
+                    if (isGood) R.color.eco_green_light else R.color.text_error
+                )
             )
 
             val remaining = CarbonCalculator.remainingCarbon(carbon)
@@ -106,9 +142,7 @@ class HomeFragment : Fragment() {
     }
 
     private fun setupBottomNavigation(view: View) {
-        // Home tab - already here, do nothing
         view.findViewById<View>(R.id.tab_home).setOnClickListener { }
-
         view.findViewById<View>(R.id.tab_favorites).setOnClickListener {
             findNavController().navigate(R.id.action_homeFragment_to_favoritesFragment)
         }

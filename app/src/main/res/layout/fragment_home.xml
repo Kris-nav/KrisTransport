@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/primary">
@@ -38,6 +39,41 @@
                     android:textSize="@dimen/text_size_lg"
                     android:textColor="@color/text_secondary"
                     android:layout_marginTop="@dimen/spacing_xs" />
+
+                <!-- SEARCH BAR -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height_input"
+                    android:orientation="horizontal"
+                    android:background="@drawable/rounded_input_background"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="@dimen/padding_default"
+                    android:layout_marginTop="@dimen/spacing_md">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🔍"
+                        android:textSize="@dimen/text_size_lg"
+                        android:layout_marginEnd="@dimen/spacing_sm" />
+
+                    <EditText
+                        android:id="@+id/et_search"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:hint="Search routes..."
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/text_secondary"
+                        android:textSize="@dimen/text_size_md"
+                        android:inputType="text"
+                        android:imeOptions="actionSearch"
+                        android:maxLines="1"
+                        android:singleLine="true" />
+
+                </LinearLayout>
+
             </LinearLayout>
         </FrameLayout>
 
@@ -163,8 +199,9 @@
             </FrameLayout>
         </FrameLayout>
 
-        <!-- Routes List -->
+        <!-- Routes Label -->
         <TextView
+            android:id="@+id/tv_routes_label"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Available Routes"
@@ -173,12 +210,16 @@
             android:textStyle="bold"
             android:layout_margin="@dimen/spacing_md" />
 
+        <!-- Routes RecyclerView -->
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/rv_routes"
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:paddingBottom="@dimen/bottom_nav_height" />
+            android:paddingBottom="@dimen/bottom_nav_height"
+            android:clipToPadding="false"
+            tools:listitem="@layout/item_route_card"
+            tools:itemCount="4" />
 
         <!-- Bottom Navigation Bar -->
         <include

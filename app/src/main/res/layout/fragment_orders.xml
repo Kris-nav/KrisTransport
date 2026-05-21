@@ -3,8 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/background_primary"
-    android:paddingBottom="70dp">
+    android:background="@color/background_primary">
 
     <ScrollView
         android:layout_width="match_parent"
@@ -64,7 +63,6 @@
                     android:textColor="@color/text_secondary"
                     android:background="@drawable/rounded_background_dark"
                     android:textSize="12sp" />
-
             </LinearLayout>
 
             <!-- ORDER CARD 1 -->
@@ -74,18 +72,15 @@
                 android:background="@drawable/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="12dp">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
-
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:layout_marginBottom="8dp">
-
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
@@ -94,7 +89,6 @@
                             android:textSize="13sp"
                             android:textColor="@color/text_primary"
                             android:textStyle="bold" />
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -102,15 +96,12 @@
                             android:textSize="11sp"
                             android:textColor="@color/eco_green_light"
                             android:textStyle="bold" />
-
                     </LinearLayout>
-
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:layout_marginBottom="4dp">
-
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
@@ -118,7 +109,6 @@
                             android:text="Today, 9:41 AM"
                             android:textSize="11sp"
                             android:textColor="@color/text_secondary" />
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -126,18 +116,14 @@
                             android:textSize="12sp"
                             android:textColor="@color/eco_green_light"
                             android:textStyle="bold" />
-
                     </LinearLayout>
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Driver: Mark Santos ⭐ 4.8"
                         android:textSize="10sp"
                         android:textColor="@color/badge_gold" />
-
                 </LinearLayout>
-
             </FrameLayout>
 
             <!-- ORDER CARD 2 -->
@@ -147,18 +133,15 @@
                 android:background="@drawable/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="12dp">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
-
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:layout_marginBottom="8dp">
-
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
@@ -167,7 +150,6 @@
                             android:textSize="13sp"
                             android:textColor="@color/text_primary"
                             android:textStyle="bold" />
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -175,15 +157,12 @@
                             android:textSize="11sp"
                             android:textColor="@color/eco_green_light"
                             android:textStyle="bold" />
-
                     </LinearLayout>
-
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:layout_marginBottom="4dp">
-
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
@@ -191,7 +170,6 @@
                             android:text="Yesterday, 3:30 PM"
                             android:textSize="11sp"
                             android:textColor="@color/text_secondary" />
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -199,18 +177,14 @@
                             android:textSize="12sp"
                             android:textColor="@color/eco_green_light"
                             android:textStyle="bold" />
-
                     </LinearLayout>
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Driver: Jane Doe ⭐ 4.7"
                         android:textSize="10sp"
                         android:textColor="@color/badge_gold" />
-
                 </LinearLayout>
-
             </FrameLayout>
 
             <!-- ORDER CARD 3 -->
@@ -219,19 +193,16 @@
                 android:layout_height="wrap_content"
                 android:background="@drawable/card_background"
                 android:padding="16dp"
-                android:layout_marginBottom="24dp">
-
+                android:layout_marginBottom="12dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
-
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:layout_marginBottom="8dp">
-
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
@@ -240,7 +211,6 @@
                             android:textSize="13sp"
                             android:textColor="@color/text_primary"
                             android:textStyle="bold" />
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -248,15 +218,12 @@
                             android:textSize="11sp"
                             android:textColor="@color/eco_green_light"
                             android:textStyle="bold" />
-
                     </LinearLayout>
-
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:layout_marginBottom="4dp">
-
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
@@ -264,7 +231,6 @@
                             android:text="Last week"
                             android:textSize="11sp"
                             android:textColor="@color/text_secondary" />
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -272,22 +238,23 @@
                             android:textSize="12sp"
                             android:textColor="@color/eco_green_light"
                             android:textStyle="bold" />
-
                     </LinearLayout>
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Driver: John Smith ⭐ 4.9"
                         android:textSize="10sp"
                         android:textColor="@color/badge_gold" />
-
                 </LinearLayout>
-
             </FrameLayout>
 
         </LinearLayout>
-
     </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <include
+        layout="@layout/component_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_height" />
 
 </LinearLayout>

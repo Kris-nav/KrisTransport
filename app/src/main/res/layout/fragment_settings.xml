@@ -3,8 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/background_primary"
-    android:paddingBottom="70dp">
+    android:background="@color/background_primary">
 
     <ScrollView
         android:layout_width="match_parent"
@@ -26,7 +25,7 @@
                 android:textStyle="bold"
                 android:layout_marginBottom="24dp" />
 
-            <!-- ============ PROFILE SECTION ============ -->
+            <!-- MY ACCOUNT SECTION -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -51,7 +50,6 @@
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
 
-                    <!-- Avatar -->
                     <FrameLayout
                         android:layout_width="50dp"
                         android:layout_height="50dp"
@@ -70,7 +68,6 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:orientation="vertical">
-
                         <TextView
                             android:id="@+id/tv_user_name"
                             android:layout_width="wrap_content"
@@ -79,7 +76,6 @@
                             android:textSize="@dimen/text_size_md"
                             android:textColor="@color/white"
                             android:textStyle="bold" />
-
                         <TextView
                             android:id="@+id/tv_email"
                             android:layout_width="wrap_content"
@@ -107,13 +103,11 @@
                 android:background="@drawable/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="24dp">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
-
                     <TextView
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
@@ -122,7 +116,6 @@
                         android:textSize="13sp"
                         android:textColor="@color/text_error"
                         android:textStyle="bold" />
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -132,7 +125,7 @@
                 </LinearLayout>
             </FrameLayout>
 
-            <!-- ============ APP SETTINGS SECTION ============ -->
+            <!-- APP SETTINGS SECTION -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -142,26 +135,23 @@
                 android:textStyle="bold"
                 android:layout_marginBottom="12dp" />
 
-            <!-- NOTIFICATIONS -->
+            <!-- Notifications -->
             <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="8dp">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
-
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:orientation="vertical">
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -169,7 +159,6 @@
                             android:textSize="13sp"
                             android:textColor="@color/text_primary"
                             android:textStyle="bold" />
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -178,7 +167,6 @@
                             android:textColor="@color/text_secondary"
                             android:layout_marginTop="2dp" />
                     </LinearLayout>
-
                     <Switch
                         android:id="@+id/notificationsSwitch"
                         android:layout_width="wrap_content"
@@ -187,19 +175,17 @@
                 </LinearLayout>
             </FrameLayout>
 
-            <!-- LANGUAGE -->
+            <!-- Language -->
             <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="8dp">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -208,7 +194,6 @@
                         android:textColor="@color/text_primary"
                         android:textStyle="bold"
                         android:layout_marginBottom="8dp" />
-
                     <Spinner
                         android:id="@+id/languageSpinner"
                         android:layout_width="match_parent"
@@ -217,19 +202,17 @@
                 </LinearLayout>
             </FrameLayout>
 
-            <!-- THEME -->
+            <!-- Theme -->
             <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="24dp">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -238,7 +221,6 @@
                         android:textColor="@color/text_primary"
                         android:textStyle="bold"
                         android:layout_marginBottom="8dp" />
-
                     <Spinner
                         android:id="@+id/themeSpinner"
                         android:layout_width="match_parent"
@@ -247,7 +229,7 @@
                 </LinearLayout>
             </FrameLayout>
 
-            <!-- ============ HELP & SUPPORT SECTION ============ -->
+            <!-- HELP & SUPPORT SECTION -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -257,20 +239,18 @@
                 android:textStyle="bold"
                 android:layout_marginBottom="12dp" />
 
-            <!-- PRIVACY POLICY -->
+            <!-- Privacy Policy -->
             <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="8dp">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
-
                     <TextView
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
@@ -279,7 +259,6 @@
                         android:textSize="13sp"
                         android:textColor="@color/text_primary"
                         android:textStyle="bold" />
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -289,20 +268,18 @@
                 </LinearLayout>
             </FrameLayout>
 
-            <!-- TERMS -->
+            <!-- Terms -->
             <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="8dp">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
-
                     <TextView
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
@@ -311,7 +288,6 @@
                         android:textSize="13sp"
                         android:textColor="@color/text_primary"
                         android:textStyle="bold" />
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -321,26 +297,23 @@
                 </LinearLayout>
             </FrameLayout>
 
-            <!-- ABOUT -->
+            <!-- About -->
             <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/card_background"
                 android:padding="16dp"
-                android:layout_marginBottom="24dp">
-
+                android:layout_marginBottom="8dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
-
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:orientation="vertical">
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -348,7 +321,6 @@
                             android:textSize="13sp"
                             android:textColor="@color/text_primary"
                             android:textStyle="bold" />
-
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -357,7 +329,6 @@
                             android:textColor="@color/text_secondary"
                             android:layout_marginTop="2dp" />
                     </LinearLayout>
-
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -369,4 +340,11 @@
 
         </LinearLayout>
     </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <include
+        layout="@layout/component_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_height" />
+
 </LinearLayout>

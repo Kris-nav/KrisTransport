@@ -1,93 +1,93 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
     android:background="@color/background_primary">
 
-    <!-- Main Content -->
-    <LinearLayout
+    <!-- Header -->
+    <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical">
+        android:layout_height="wrap_content"
+        android:background="@color/primary_dark"
+        android:padding="@dimen/padding_default">
 
-        <!-- Header -->
-        <FrameLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:background="@color/primary_dark"
-            android:padding="@dimen/padding_default">
+            android:text="Favorites"
+            android:textSize="@dimen/text_size_heading"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+    </FrameLayout>
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Favorites"
-                android:textSize="@dimen/text_size_heading"
-                android:textColor="@color/white"
-                android:textStyle="bold" />
-        </FrameLayout>
+    <!-- Favorites List (visible when has favorites) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_favorites"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="@dimen/spacing_sm"
+        android:paddingBottom="@dimen/spacing_md"
+        android:clipToPadding="false"
+        android:visibility="gone" />
 
-        <!-- Favorites List (visible when has favorites) -->
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rv_favorites"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
-            android:paddingTop="@dimen/spacing_sm"
-            android:paddingBottom="80dp"
-            android:clipToPadding="false"
-            android:visibility="gone" />
+    <!-- Empty State -->
+    <LinearLayout
+        android:id="@+id/tv_empty_message"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/padding_large">
 
-        <!-- Empty State (visible when no favorites) -->
-        <LinearLayout
-            android:id="@+id/tv_empty_message"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
-            android:orientation="vertical"
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❤️"
+            android:textSize="60sp"
+            android:layout_marginBottom="@dimen/spacing_md" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No favorite routes yet"
+            android:textSize="@dimen/text_size_xl"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
             android:gravity="center"
-            android:padding="@dimen/padding_large">
+            android:layout_marginBottom="@dimen/spacing_sm" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="❤️"
-                android:textSize="60sp"
-                android:layout_marginBottom="@dimen/spacing_md" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="No favorite routes yet"
-                android:textSize="@dimen/text_size_xl"
-                android:textColor="@color/text_primary"
-                android:textStyle="bold"
-                android:gravity="center"
-                android:layout_marginBottom="@dimen/spacing_sm" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Add your favorite jeepney routes for quick booking"
-                android:textSize="@dimen/text_size_md"
-                android:textColor="@color/text_secondary"
-                android:gravity="center" />
-        </LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add your favorite jeepney routes for quick booking"
+            android:textSize="@dimen/text_size_md"
+            android:textColor="@color/text_secondary"
+            android:gravity="center" />
 
     </LinearLayout>
 
-    <!-- Add Button (always visible at bottom) -->
+    <!-- Add Button -->
     <Button
         android:id="@+id/btn_add_favorite"
         android:layout_width="match_parent"
         android:layout_height="@dimen/button_height_lg"
-        android:layout_gravity="bottom"
         android:layout_marginStart="@dimen/padding_default"
         android:layout_marginEnd="@dimen/padding_default"
-        android:layout_marginBottom="80dp"
+        android:layout_marginBottom="@dimen/spacing_md"
+        android:layout_marginTop="@dimen/spacing_sm"
         android:text="Add to Favorites"
         android:textColor="@color/black"
         android:textStyle="bold"
         android:textSize="@dimen/text_size_lg"
         android:background="@drawable/badge_background" />
 
-</FrameLayout>
+    <!-- Bottom Navigation -->
+    <include
+        layout="@layout/component_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_height" />
+
+</LinearLayout>

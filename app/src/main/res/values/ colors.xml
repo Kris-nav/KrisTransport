@@ -11,7 +11,9 @@
     <color name="background_card">#252525</color>
     <color name="background_secondary">#404040</color>
     <color name="background_tertiary">#1A1A1A</color>
-    <color name="splash_background">#A56B6B</color>
+
+    <!-- Splash Background — now dark gray matching app theme -->
+    <color name="splash_background">#2D2D2D</color>
 
     <!-- Text Colors -->
     <color name="text_primary">#FFFFFF</color>
